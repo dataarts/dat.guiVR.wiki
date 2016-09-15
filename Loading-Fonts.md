@@ -17,8 +17,11 @@ So that it looks like
 You can also change the location of these font files by telling GUIVR where they are:
 
 `const gui = DATGUIVR({
+
   fontPath: 'your/font/path',
+
   fontName: 'yourFontName'
+
 });`
 
 GUIVR Expects a .png and .fnt file to be located as `your/font/path/yourFontName.png/fnt`.
