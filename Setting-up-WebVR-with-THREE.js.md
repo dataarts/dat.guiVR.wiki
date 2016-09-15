@@ -11,6 +11,7 @@ In our examples we use a minimal boilerplate called [three-vr-viewer](https://gi
 Include [three.js](https://github.com/mrdoob/three.js/tree/dev/build) and three-vr-viewer.js script in your html using the `<script>` tag.
 
 Then, somewhere in another script:
+
 `const { scene, camera, renderer, events, toggleVR, controllers, vrEffect } = VRViewer({THREE});`
 
 This will give you a simple starting point for having VR view and controllers.
