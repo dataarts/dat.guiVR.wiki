@@ -25,3 +25,7 @@ These allow you to bind anything to GUIVR's inputs. For example you can make a m
       document.addEventListener( 'mousedown', function(){ laser.pressed( true ); } );
 
 This is useful for adding things like Google Cardboard which won't have native button presses but rely on touching the browser surface to emulate a press event.
+
+## Mouse
+
+By default GUIVR binds the mouse from the browser as an input type. You don't have to do anything, simply not enable VR and you can click and drag any slider or push any button on GUIVR.
