@@ -1,4 +1,3 @@
-# Setting up WebVR with THREE.js
 Though it's out of the domain of this project, there are many resources to getting you started.
 
 Examples
