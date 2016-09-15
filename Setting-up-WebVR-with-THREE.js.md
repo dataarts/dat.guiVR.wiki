@@ -8,7 +8,7 @@ Examples
 
 In our examples we use a minimal boilerplate called [three-vr-viewer](https://github.com/mflux/three-vr-viewer). 
 
-Include [three.js](https://github.com/mrdoob/three.js/tree/dev/build) and three-vr-viewer.js script in your html using the <script> tag.
+Include [three.js](https://github.com/mrdoob/three.js/tree/dev/build) and three-vr-viewer.js script in your html using the `<script>` tag.
 
 Then, somewhere in another script:
 `const { scene, camera, renderer, events, toggleVR, controllers, vrEffect } = VRViewer({THREE});`
