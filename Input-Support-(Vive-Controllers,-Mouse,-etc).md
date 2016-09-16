@@ -9,6 +9,36 @@ ViveController in this case is an instance of `THREE.ViveController`.
 
 If a THREE.ViveController is given to `gui.addInputObject()`, then GUIVR will automatically bind the relevant interactivity (trigger, grip, haptic feedback).
 
+## Gaze (Cardboard, etc)
+
+All you have to do is add the THREE.js camera as an input.
+
+      const gazeInput = gui.addInputObject( camera );
+
+You can avoid seeing the laser by only adding the cursor to the scene:
+
+      scene.add( gazeInput.cursor );
+
+And for press you can bind mouse or touch so GUIVR knows when they should happen:
+
+      ['mousedown','touchstart']
+      .forEach( function(e){
+          window.addEventListener(e, function(){
+            gazeInput.pressed( true );
+          }, false );
+      });
+
+      ['mouseup','touchend']
+      .forEach( function(e){
+          window.addEventListener(e, function(){
+            gazeInput.pressed( false );
+          }, false );
+      });
+
+See examples/gaze.html for working sample.
+
+
+
 ## Any Object3D
 
 `gui.addInputObject()` can take anything of type THREE.Object3D. This means you can add cameras, lights, arbitrary 3D meshes as input objects to GUIVR.
