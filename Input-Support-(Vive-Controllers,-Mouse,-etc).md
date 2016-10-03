@@ -2,7 +2,7 @@ Because GUIVR lives entirely in WebGL, access to events and button presses are e
 
 ## Vive Controllers
 
-      const input = gui.addInputObject( viveController );
+      const input = dat.GUIVR.addInputObject( viveController );
       scene.add( input );
 
 ViveController in this case is an instance of `THREE.ViveController`.
@@ -13,7 +13,7 @@ If a THREE.ViveController is given to `gui.addInputObject()`, then GUIVR will au
 
 All you have to do is add the THREE.js camera as an input.
 
-      const gazeInput = gui.addInputObject( camera );
+      const gazeInput = dat.GUIVR.addInputObject( camera );
 
 You can avoid seeing the laser by only adding the cursor to the scene:
 
@@ -41,9 +41,9 @@ See examples/gaze.html for working sample.
 
 ## Any Object3D
 
-`gui.addInputObject()` can take anything of type THREE.Object3D. This means you can add cameras, lights, arbitrary 3D meshes as input objects to GUIVR.
+`dat.GUIVR.addInputObject()` can take anything of type THREE.Object3D. This means you can add cameras, lights, arbitrary 3D meshes as input objects to GUIVR.
 
-`gui.addInputObject()` returns an Input object which represents a laser pointer that gets internally updated. The laser is only shown when it crosses any of GUIVR's panels.
+`gdat.GUIVR.addInputObject()` returns an Input object which represents a laser pointer that gets internally updated. The laser is only shown when it crosses any of GUIVR's panels.
 
 The Input object also has the following methods:
 
@@ -58,4 +58,6 @@ This is useful for adding things like Google Cardboard which won't have native b
 
 ## Mouse
 
-By default GUIVR binds the mouse from the browser as an input type. You don't have to do anything, simply not enable VR and you can click and drag any slider or push any button on GUIVR.
+GUIVR can also take the mouse as a input. For that, you need to give it THREE.js' camera and renderer
+
+`dat.GUIVR.enableMouse( camera, renderer )`
