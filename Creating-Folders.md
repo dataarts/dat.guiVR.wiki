@@ -2,18 +2,19 @@ Folders in GUIVR are similar to [folders in regular dat gui](https://workshop.ch
 
 In GUIVR, folders are Object3Ds that should be added to the scene
 
-      const folder = gui.addFolder( 'folder settings' );
+      const folder = dat.GUI.create( 'folder settings' );
       scene.add( folder );
 
 You can still position, scale, and rotate these folders.
 
 Next, you can add controllers to them:
 
-      controller = gui.add( state, 'radius', 1, 20 );
-      folder.add( controller )
+      controller = folder.add( state, 'radius', 1, 20 );
 
-The folder.add function can take any number of controllers, so you can do
+The returned controller is a THREE.js object, so you can re-position or add them elsewhere on your scene.
 
-      folder.add( controller1, controller2, controller3, controller4, etc );
+To add an existing controller to a folder (any number of them), you do
+
+      folder.addController( controller1, controller2, controller3, controller4, etc );
 
 For the time being you can't nest folders.
