@@ -1,21 +1,27 @@
+To add controllers, first you must have a group to add it to.
+
+# Create a new folder
+    const folder = dat.GUI.create( 'settings' );
+    scene.add( folder );
+
 # Sliders
-    gui.add( object, 'numericProperty', min, max );
+    folder.add( object, 'numericProperty', min, max );
 
 Sliders have a step function which forces the value to be within the specified increment.
 
-    gui.add( object, 'property', min, max ).step( 0.1 );
+    folder.add( object, 'property', min, max ).step( 0.1 );
 
 # Checkboxes
-    gui.add( state, 'boolProperty' );
+    folder.add( state, 'boolProperty' );
 
 If `state.boolProperty = true` or `false` then the controller will become a checkbox.
 
 # Dropdowns
-    gui.add( state, 'anyProperty', arrayOrObject );
+    folder.add( state, 'anyProperty', arrayOrObject );
 
 If the third argument is an array or object, the controller will become a dropdown with those options.
 
 # Buttons
-    gui.add( state, 'functionProperty' );
+    folder.add( state, 'functionProperty' );
 
 If `state.functionProperty` is a function then the controller will become a button and the function will run whenever you press it.
