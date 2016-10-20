@@ -2,7 +2,7 @@ Folders in GUIVR are similar to [folders in regular dat gui](https://workshop.ch
 
 In GUIVR, folders are Object3Ds that should be added to the scene
 
-      const folder = dat.GUI.create( 'folder settings' );
+      const folder = dat.GUIVR.create( 'folder settings' );
       scene.add( folder );
 
 You can still position, scale, and rotate these folders.
