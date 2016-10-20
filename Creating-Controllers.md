@@ -1,7 +1,7 @@
 To add controllers, first you must have a group to add it to.
 
 # Create a new folder
-    const folder = dat.GUI.create( 'settings' );
+    const folder = dat.GUIVR.create( 'settings' );
     scene.add( folder );
 
 # Sliders
