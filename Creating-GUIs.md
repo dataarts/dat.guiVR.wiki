@@ -5,7 +5,7 @@ In GUIVR, GUIs are Object3Ds that should be added to the scene
       const gui = dat.GUIVR.create( 'settings' );
       scene.add( gui );
 
-You can still position, scale, and rotate these folders.
+You can still position, scale, and rotate these GUIs.
 
 Next, you can add controllers to them:
 
