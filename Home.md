@@ -4,7 +4,7 @@ Check out [Setting up WebVR with THREE.js](https://github.com/dataarts/dat.guiVR
 ## If you're familiar already with dat.GUI
 Check out [how to create controllers in GUIVR](https://github.com/dataarts/dat.guiVR/wiki/Creating-Controllers). 
 
-Use [guis to group controllers](https://github.com/dataarts/dat.guiVR/wiki/Creating-Folders).
+Use [GUIs to group controllers](https://github.com/dataarts/dat.guiVR/wiki/Creating-GUIs).
 
 ## Adding support for Cardboard, Oculus, and other devices
 [You can add custom inputs and bind them](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vive-Controllers,-Mouse,-etc)).
