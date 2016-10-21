@@ -1,4 +1,4 @@
-To add controllers, first you must have a group to add it to.
+To add controllers, first you must have a GUI to add it to.
 
 # Create a new GUI
     const gui = dat.GUIVR.create( 'settings' );
