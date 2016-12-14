@@ -13,17 +13,43 @@ Takes any object3D and returns an Input (laser pointer) for dat.GUIVR.
 ## .enableMouse() / .disableMouse()
 Enables or disables mouse interaction.
 
+
 # GUI Object
 Each GUI is a self contained list of controllers that can be moved around and minimized.
 
-## .add( arg1, arg2, arg3, ... )
+## .add( object, property, arg3, arg4, ... )
 Creates a new controller and returns it. See controllers and [controllers and how to create them](https://github.com/dataarts/dat.guiVR/wiki/Creating-Controllers).
 
 Example:
+
 `gui.add( object, 'numericProperty', min, max );`
 
-## .addController( controller1, controller2, controller3, ... )
-Adds existing controller(s) to the existing gui.
+This creates a slider that manipulates object.numericProperty.
 
-Example:
+## .addSlider( min, max )
+Adds a stateless slider controller where the value is implicit. Equivalent to doing:
 
+`gui.add( {x:0}, 'x', min, max );`
+
+* min/max: numbers
+
+## .addDropdown( options )
+Adds a stateless dropdown controller. Equivalent to doing:
+
+`gui.add( {option:''}, [options...] );`
+
+* options: an array or object literal
+
+## .addCheckbox( defaultOption )
+Adds a stateless checkbox controller. Equivalent to doing:
+
+`gui.add( {flag: false}, 'flag' );`
+
+* defaultOption: boolean, sets the initial state
+
+## .addSimpleButton( func )
+Adds a stateless button controller. Equivalent to doing:
+
+`gui.add( {f:function(){...}}, 'f' );
+
+* func: any function that will be run when the button is pressed
