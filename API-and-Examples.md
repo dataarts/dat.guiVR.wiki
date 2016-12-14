@@ -8,7 +8,23 @@ Returns a GUI Object.
 
 ## .addInputObject( object3D )
 Takes any object3D and returns an Input (laser pointer) for dat.GUIVR.
-* object3D: any THREE.Object3D object (mesh, group, etc)
+* object3D: any THREE.Object3D object (mesh, group, camera, etc)
+
+Examples:
+
+This adds a camera as an input object.
+
+`const gazeInput = dat.GUIVR.addInputObject( camera );`
+
+This adds a Vive controller as an input object.
+
+`const guiInputRight = dat.GUIVR.addInputObject( controllers[ 0 ] );`
+
+Once created, you must add it to your scene to be visible
+
+`scene.add( guiInputRight );`
+
+See Input Objects.
 
 ## .enableMouse() / .disableMouse()
 Enables or disables mouse interaction.
@@ -53,3 +69,31 @@ Adds a stateless button controller. Equivalent to doing:
 `gui.add( {f:function(){...}}, 'f' );
 
 * func: any function that will be run when the button is pressed
+
+# Input Object
+An input object represents the laser pointer for how you interact with dat.GUIVR. It's created when you add an input:
+
+`const guiInputRight = dat.GUIVR.addInputObject( controllers[ 0 ] );`
+
+An Input Object is a actually an Object3D, which means you can attach it to the scene for it to be rendered:
+
+`scene.add( guiInputRight );`
+
+You can also attach other things to it if you want:
+
+`guiInputRight.add( light );`
+
+The Input Object has the following properties and methods:
+
+## .cursor
+A mesh representing where the laser pointer of the input ends.
+
+## .pressed( flag ) and .gripped( flag )
+Manually set button presses for the input. Pressed represents a click or a Vive trigger pull. Gripped is when you squeeze the grip button on the Vive controller. This is used when you want to bind custom inputs (like gaze) to activate dat.GUIVR. See [Input Support](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vive-Controllers,-Mouse,-etc)).
+
+* flag: boolean, whether or not the button is pressed
+
+Example:
+
+`document.addEventListener( 'mousedown', function(){ input.pressed( true ); } );`
+
