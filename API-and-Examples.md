@@ -160,11 +160,11 @@ Sets the label for the controller.
 Sets the label for the controller.
 
 Example
-  const state = {        
-    reset: function(){
-      console.log( 'reset' );
+    const state = {        
+      reset: function(){
+        console.log( 'reset' );
+      }
     }
-  }
 
-  var button = gui.add( state, 'reset' );
+    var button = gui.add( state, 'reset' );
 
