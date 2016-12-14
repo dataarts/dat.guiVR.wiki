@@ -129,6 +129,16 @@ Sets the max value for this slider.
 ## .step( number )
 Sets the "step" value for this slider. For example at step 1, the slider will only increment at integers (0, 1, 2, 3, up to max). At step 0.1, the slider will only increment at 0.1 steps (0, 0.1, 0.2, etc).
 
+Example
+
+    const state = {        
+      size: 12
+    };
+
+    var slider = gui.add( state, 'size', 0, 30 ).step( 0.1 ).onChange( function( value ){
+      mesh.scale.setScalar( value );
+    });
+
 ***
 
 # Dropdown Controller
@@ -140,6 +150,17 @@ Makes the controller update itself based on changes to the object property.
 
 ## .name( name )
 Sets the label for the controller.
+
+
+Example
+
+    const state = {        
+      colors: ['0xff0000', '0x00ff00', '0x0000ff']
+    };
+
+    var dropdown = gui.add( state, 'colors' ).onChange( function( color ){
+      material.color.setHex( color );
+    });
 
 ***
 
@@ -153,6 +174,16 @@ Makes the controller update itself based on changes to the object property.
 ## .name( name )
 Sets the label for the controller.
 
+Example
+
+    const state = {        
+      wireframe: false
+    };
+
+    var dropdown = gui.add( state, 'wireframe' ).onChange( function( flag ){
+      material.wireframe = flag;
+    });
+
 ***
 
 # Button Controller
@@ -160,11 +191,12 @@ Sets the label for the controller.
 Sets the label for the controller.
 
 Example
+
     const state = {        
       reset: function(){
         console.log( 'reset' );
       }
-    }
+    };
 
     var button = gui.add( state, 'reset' );
 
