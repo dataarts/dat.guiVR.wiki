@@ -29,6 +29,7 @@ See Input Objects.
 ## .enableMouse() / .disableMouse()
 Enables or disables mouse interaction.
 
+***
 
 # GUI Object
 Each GUI is a self contained list of controllers that can be moved around and minimized.
@@ -70,6 +71,8 @@ Adds a stateless button controller. Equivalent to doing:
 
 * func: any function that will be run when the button is pressed
 
+***
+
 # Input Object
 An input object represents the laser pointer for how you interact with dat.GUIVR. It's created when you add an input:
 
@@ -97,3 +100,53 @@ Example:
 
 `document.addEventListener( 'mousedown', function(){ input.pressed( true ); } );`
 
+***
+
+# Slider Controller
+## .onChange( func )
+Sets a callback that will be run whenever the value changes via interaction with the controller. The function will have an argument for the updated value. Called every frame when updating the value.
+
+## .listen()
+Makes the controller update itself based on changes to the object property.
+
+## .name( name )
+Sets the label for the controller.
+
+## .min( number )
+Sets the min value for this slider.
+
+## .max( number )
+Sets the max value for this slider.
+
+## .step( number )
+Sets the "step" value for this slider. For example at step 1, the slider will only increment at integers (0, 1, 2, 3, up to max). At step 0.1, the slider will only increment at 0.1 steps (0, 0.1, 0.2, etc).
+
+***
+
+# Dropdown Controller
+## .onChange( func )
+Sets a callback that will be run whenever the value changes via interaction with the controller. The function will have an argument for the updated value. Called every frame when updating the value.
+
+## .listen()
+Makes the controller update itself based on changes to the object property.
+
+## .name( name )
+Sets the label for the controller.
+
+***
+
+# Checkbox Controller
+## .onChange( func )
+Sets a callback that will be run whenever the value changes via interaction with the controller. The function will have an argument for the updated value. Called every frame when updating the value.
+
+## .listen()
+Makes the controller update itself based on changes to the object property.
+
+## .name( name )
+Sets the label for the controller.
+
+***
+
+# Button Controller
+## .name( name )
+Sets the label for the controller.
