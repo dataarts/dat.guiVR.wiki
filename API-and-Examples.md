@@ -158,3 +158,13 @@ Sets the label for the controller.
 # Button Controller
 ## .name( name )
 Sets the label for the controller.
+
+Example
+  const state = {        
+    reset: function(){
+      console.log( 'reset' );
+    }
+  }
+
+  var button = gui.add( state, 'reset' );
+
