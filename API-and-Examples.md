@@ -26,7 +26,7 @@ Once created, you must add it to your scene to be visible
 
 `scene.add( guiInputRight );`
 
-See Input Objects.
+See [Input Objects](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#input-object).
 
 ## .enableMouse() / .disableMouse()
 Enables or disables mouse interaction.
@@ -39,11 +39,13 @@ Each GUI is a self contained list of controllers that can be moved around and mi
 ## .add( object, property, arg3, arg4, ... )
 Creates a new controller and returns it. See controllers and [controllers and how to create them](https://github.com/dataarts/dat.guiVR/wiki/Creating-Controllers).
 
+Each type of Controller has its own methods and properties. See [Slider Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#slider-controller), [Dropdown Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#dropdown-controller), [Checkbox Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#checkbox-controller), and [Button Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#button-controller).
+
 Example:
 
 `gui.add( object, 'numericProperty', min, max );`
 
-This creates a slider that manipulates object.numericProperty.
+This creates a Slider Controller that manipulates object.numericProperty.
 
 ## .addSlider( min, max )
 Adds a stateless slider controller where the value is implicit. Equivalent to doing:
