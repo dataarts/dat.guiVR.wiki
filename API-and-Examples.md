@@ -12,7 +12,7 @@ Returns a GUI Object.
 
 ## .addInputObject( object3D )
 Takes any object3D and returns an Input (laser pointer) for dat.GUIVR.
-* object3D: any THREE.Object3D object (mesh, group, camera, etc)
+* object3D: any `THREE.Object3D` object (mesh, group, camera, etc)
 
 Examples:
 
