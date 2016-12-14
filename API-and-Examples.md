@@ -5,7 +5,9 @@ Namespace for the module. Has a few methods:
 
 ## .create( name )
 Returns a GUI Object.
+
 `const gui = dat.GUIVR.create( name );`
+
 * name: what text will show up at the top of the gui tab
 
 ## .addInputObject( object3D )
