@@ -98,7 +98,9 @@ The Input Object has the following properties and methods:
 A mesh representing where the laser pointer of the input ends.
 
 ## .pressed( flag ) and .gripped( flag )
-Manually set button presses for the input. Pressed represents a click or a Vive trigger pull. Gripped is when you squeeze the grip button on the Vive controller. This is used when you want to bind custom inputs (like gaze) to activate dat.GUIVR. See [Input Support](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vive-Controllers,-Mouse,-etc)).
+Manually set button presses for the input. Pressed represents a click or a Vive trigger pull. Gripped is when you squeeze the grip button on the Vive controller. This is used when you want to bind custom inputs (like gaze) to activate dat.GUIVR. 
+
+See [Input Support](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vive-Controllers,-Mouse,-etc)) for more details.
 
 * flag: boolean, whether or not the button is pressed
 
