@@ -1,5 +1,3 @@
-
-
 # dat.GUIVR
 Namespace for the module. Has a few methods:
 
@@ -14,7 +12,7 @@ Returns a GUI Object.
 Takes any object3D and returns an Input (laser pointer) for dat.GUIVR.
 * object3D: any `THREE.Object3D` object (mesh, group, camera, etc)
 
-Examples:
+### Example
 
 This adds a camera as an input object.
 
@@ -43,7 +41,7 @@ Creates a new controller and returns it. See controllers and [controllers and ho
 
 Each type of Controller has its own methods and properties. See [Slider Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#slider-controller), [Dropdown Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#dropdown-controller), [Checkbox Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#checkbox-controller), and [Button Controller](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples#button-controller).
 
-Example:
+### Example
 
 `gui.add( object, 'numericProperty', min, max );`
 
@@ -104,7 +102,7 @@ See [Input Support](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vi
 
 * flag: boolean, whether or not the button is pressed
 
-Example:
+### Example
 
 `document.addEventListener( 'mousedown', function(){ input.pressed( true ); } );`
 
@@ -129,7 +127,7 @@ Sets the max value for this slider.
 ## .step( number )
 Sets the "step" value for this slider. For example at step 1, the slider will only increment at integers (0, 1, 2, 3, up to max). At step 0.1, the slider will only increment at 0.1 steps (0, 0.1, 0.2, etc).
 
-Example
+### Example
 
     const state = {        
       size: 12
@@ -152,7 +150,7 @@ Makes the controller update itself based on changes to the object property.
 Sets the label for the controller.
 
 
-Example
+### Example
 
     const state = {        
       colors: ['0xff0000', '0x00ff00', '0x0000ff']
@@ -174,7 +172,7 @@ Makes the controller update itself based on changes to the object property.
 ## .name( name )
 Sets the label for the controller.
 
-Example
+### Example
 
     const state = {        
       wireframe: false
@@ -190,7 +188,7 @@ Example
 ## .name( name )
 Sets the label for the controller.
 
-Example
+### Example
 
     const state = {        
       reset: function(){
