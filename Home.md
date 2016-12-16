@@ -6,5 +6,7 @@ Check out [how to create controllers in GUIVR](https://github.com/dataarts/dat.g
 
 Use [GUIs to group controllers](https://github.com/dataarts/dat.guiVR/wiki/Creating-GUIs).
 
+Full [API docs with Examples](https://github.com/dataarts/dat.guiVR/wiki/API-and-Examples)
+
 ## Adding support for Cardboard, Oculus, and other devices
 [You can add custom inputs and bind them](https://github.com/dataarts/dat.guiVR/wiki/Input-Support-(Vive-Controllers,-Mouse,-etc)).
