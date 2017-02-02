@@ -68,7 +68,7 @@ Adds a stateless checkbox controller. Equivalent to doing:
 
 * defaultOption: boolean, sets the initial state
 
-## .addSimpleButton( func )
+## .addButton( func )
 Adds a stateless button controller. Equivalent to doing:
 
 `gui.add( {f:function(){...}}, 'f' );
